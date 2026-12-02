@@ -22,13 +22,13 @@ Plugin profissional de marketing para escritórios de advocacia e empreendedores
 
 **Claude Desktop (Cowork):**
 1. Settings → Plugins → Add marketplace
-2. URL: `https://github.com/sbroggioadv/marketing-adv-os-marketplace`
+2. URL: `https://github.com/Ia-Combativa-Market-Place/marketing-adv-os-marketplace`
 3. Selecione **marketing-adv-os** → Install
 4. Reinicie e digite `/start-marketing`
 
 **Claude Code (CLI):**
 ```bash
-claude plugin marketplace add sbroggioadv/marketing-adv-os-marketplace
+claude plugin marketplace add Ia-Combativa-Market-Place/marketing-adv-os-marketplace
 claude plugin install marketing-adv-os@marketing-adv-os-marketplace
 ```
 
